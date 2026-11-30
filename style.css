@@ -1,0 +1,79 @@
+/* Visual do CineBot */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #12121c;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.chat {
+  width: 100%;
+  max-width: 500px;
+  background: #1e1e2e;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+h1 { text-align: center; }
+
+.subtitulo {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+/* Caixa das mensagens */
+.caixa-chat {
+  height: 350px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: #12121c;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.mensagem {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  line-height: 1.4;
+}
+
+.mensagem.usuario { align-self: flex-end; background: #e50914; }
+.mensagem.bot { align-self: flex-start; background: #2d2d44; }
+.mensagem.sistema {
+  align-self: center;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Formulário */
+.formulario { display: flex; gap: 8px; }
+
+.formulario input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.formulario button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #e50914;
+  color: #fff;
+  cursor: pointer;
+}
